@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "download_url": "https://www.crazyamazingdesigns.com/account",
+  "release_notes": "First release. Turns any Bitfocus Companion variable into a live web URL for ProPresenter stage display layouts.",
+  "min_macos_version": "13.0"
+}
