@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
+  "version": "1.1.9",
   "download_url": "https://www.crazyamazingdesigns.com/account",
-  "release_notes": "The menu bar now shows which version you are running. Fixes the first-run experience so a fresh install only ships example widgets that work with no gear connected.",
+  "release_notes": "New: song arrangement widgets. StageFeed reads ProPresenter directly and shows the live song as colored blocks with the section you're in, slides left, and the current and next section. New: a /check page that tells you whether a stage display shape can show widgets. Widgets now work on older web engines and recover on their own if a shape loads before its widget exists. Custom arrangements need ProPresenter 20 or newer.",
   "min_macos_version": "13.0"
 }
